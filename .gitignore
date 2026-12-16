@@ -1,0 +1,51 @@
+
+# ==========================================
+# CLE - Big Data & EDW
+# Repository Git Ignore Rules
+# ==========================================
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+.venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+logs/
+
+# Database backups
+*.dump
+*.backup
+*.sql.gz
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and development cache
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
