@@ -1,0 +1,18 @@
+
+{
+    "datasets": [
+        {
+            "name": "orders",
+            "input": "data/raw/orders.csv",
+            "output": "data/cleaned/orders_clean.parquet",
+            "id_column": "id"
+        },
+        {
+            "name": "customers",
+            "input": "data/raw/customers.csv",
+            "output": "data/cleaned/customers_clean.parquet",
+            "id_column": "customer_id"
+        }
+    ],
+    "logging_level": "INFO"
+}
