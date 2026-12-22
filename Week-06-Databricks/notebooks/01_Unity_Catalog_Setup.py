@@ -1,0 +1,17 @@
+# Databricks notebook source
+# MAGIC %sql
+# MAGIC CREATE CATALOG IF NOT EXISTS cle_catalog;
+# MAGIC
+# MAGIC USE CATALOG cle_catalog;
+# MAGIC
+# MAGIC CREATE SCHEMA IF NOT EXISTS retail;
+# MAGIC
+# MAGIC USE SCHEMA retail;
+# MAGIC
+# MAGIC CREATE VOLUME IF NOT EXISTS raw_data;
+# MAGIC
+# MAGIC SHOW CATALOGS;
+# MAGIC
+# MAGIC SHOW SCHEMAS IN cle_catalog;
+# MAGIC
+# MAGIC SHOW VOLUMES IN cle_catalog.retail;
