@@ -1,0 +1,11 @@
+sale_id,product,category,region,quantity,unit_price,sale_date
+1,Laptop,Electronics,West,2,55000,2026-01-01
+2,Mouse,Accessories,North,5,800,2026-01-02
+3,Keyboard,Accessories,South,3,1500,2026-01-03
+4,Monitor,Electronics,East,2,12000,2026-01-04
+5,Headphones,Accessories,West,4,2000,2026-01-05
+6,Laptop,Electronics,North,1,55000,2026-01-06
+7,Printer,Electronics,South,2,8500,2026-01-07
+8,Mouse,Accessories,East,10,800,2026-01-08
+9,Monitor,Electronics,West,3,12000,2026-01-09
+10,Keyboard,Accessories,North,4,1500,2026-01-10
